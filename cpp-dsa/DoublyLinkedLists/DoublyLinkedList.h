@@ -35,8 +35,9 @@ public:
 
 	// Leetcode problems
 
-	bool isPalindrome(); // O(n)
+	bool isPalindrome() const; // O(n)
 	void reverse(); // O(n)
 	void partitionList(int value); // O(n)
+	void reverseBetween(int index1, int index2); // O(n)
 
 };

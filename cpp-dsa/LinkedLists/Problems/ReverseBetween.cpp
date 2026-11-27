@@ -10,14 +10,14 @@ void LinkedList::reverseBetween(int index1, int index2) // O(n)
 
 	Node* prev = &dummy1;
 
-	for (int i = 0; i < index1; ++i)
+	for (int i = 0; i < index1; i++)
 	{
 		prev = prev->next;
 	}
 
 	Node* current = prev->next;
 
-	for (int i = 0; i < (index2 - index1); ++i)
+	for (int i = 0; i < (index2 - index1); i++)
 	{
 		Node* toMove = current->next;
 

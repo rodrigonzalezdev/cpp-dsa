@@ -1,6 +1,6 @@
 #include "../DoublyLinkedList.h"
 
-bool DoublyLinkedList::isPalindrome() // O(n)
+bool DoublyLinkedList::isPalindrome() const // O(n)
 {
 	if (length == 0 || length == 1) return true;
 
