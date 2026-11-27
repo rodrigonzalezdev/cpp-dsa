@@ -2,7 +2,7 @@
 
 void LinkedList::swapPairs() // O(n)
 {
-	if (!head) return;
+	if (!head || length == 1) return;
 
 	Node dummy(0);
 	dummy.next = head;
@@ -27,4 +27,6 @@ void LinkedList::swapPairs() // O(n)
 	}
 
 	head = dummy.next;
+
+	if (prev->next == nullptr) tail = prev;
 }

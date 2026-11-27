@@ -148,6 +148,7 @@
     <ClCompile Include="Problems\PartitionList.cpp" />
     <ClCompile Include="Problems\Reverse.cpp" />
     <ClCompile Include="Problems\ReverseBetween.cpp" />
+    <ClCompile Include="Problems\SwapPairs.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="DoublyLinkedList.h" />

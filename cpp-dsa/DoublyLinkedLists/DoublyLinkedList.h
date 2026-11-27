@@ -39,5 +39,6 @@ public:
 	void reverse(); // O(n)
 	void partitionList(int value); // O(n)
 	void reverseBetween(int index1, int index2); // O(n)
+	void swapPairs(); // O(n)
 
 };
