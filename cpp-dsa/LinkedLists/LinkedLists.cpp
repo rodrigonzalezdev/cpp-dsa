@@ -2,21 +2,13 @@
 #include <iostream>
 
 // Node class
-Node::Node(int value)
+Node::Node(int value) : value(value), next(nullptr)
 {
-	this->value = value;
-	next = nullptr;
 }
 
 // LinkedList class
-LinkedList::LinkedList(int value)
+LinkedList::LinkedList(int value) : head(new Node(value)), tail(head), length(1)
 {
-	Node* newNode = new Node(value);
-
-	head = newNode;
-	tail = newNode;
-
-	length = 1;
 }
 
 LinkedList::~LinkedList()
