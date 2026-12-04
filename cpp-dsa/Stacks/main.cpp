@@ -8,6 +8,12 @@ int main()
 
 	myStack.push(2);
 
+	myStack.push(3);
+
+	myStack.printStack();
+
+	std::cout << "***Popped " << myStack.pop() << "***\n";
+
 	myStack.printStack();
 
 	return 0;

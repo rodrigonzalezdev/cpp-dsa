@@ -43,3 +43,19 @@ void Stack::push(int value)
 
 	height++;
 }
+
+int Stack::pop()
+{
+	if (height == 0) return INT_MIN;
+
+	Node* temp = top;
+	int poppedValue = temp->value;
+
+	top = top->next;
+
+	delete temp;
+
+	height--;
+
+	return poppedValue;
+}

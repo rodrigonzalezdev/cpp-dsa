@@ -24,4 +24,5 @@ public:
 	void printStack() const;
 
 	void push(int value);
+	int pop();
 };
