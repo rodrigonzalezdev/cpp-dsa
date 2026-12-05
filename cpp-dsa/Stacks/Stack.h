@@ -23,6 +23,6 @@ public:
 
 	void printStack() const;
 
-	void push(int value);
-	int pop();
+	void push(int value); // O(1)
+	int pop(); // O(1)
 };

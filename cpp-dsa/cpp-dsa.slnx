@@ -5,5 +5,6 @@
   </Configurations>
   <Project Path="DoublyLinkedLists/DoublyLinkedLists.vcxproj" Id="a5eef377-2a6e-41ff-bb9d-ea574d13f179" />
   <Project Path="LinkedLists/LinkedLists.vcxproj" Id="26e4a782-4212-40bd-9060-932982bc636c" />
+  <Project Path="Queues/Queues.vcxproj" Id="311d0582-4cb8-45ce-92ac-5dede639b2a8" />
   <Project Path="Stacks/Stacks.vcxproj" Id="fac806ac-fb0d-4d65-9391-e59be2967000" />
 </Solution>

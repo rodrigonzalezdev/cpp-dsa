@@ -34,7 +34,7 @@ void Stack::printStack() const
 	}
 }
 
-void Stack::push(int value)
+void Stack::push(int value) // O(1)
 {
 	Node* newNode = new Node(value);
 	newNode->next = top;
@@ -44,7 +44,7 @@ void Stack::push(int value)
 	height++;
 }
 
-int Stack::pop()
+int Stack::pop() // O(1)
 {
 	if (height == 0) return INT_MIN;
 
