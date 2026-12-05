@@ -12,6 +12,10 @@ int main()
 
 	myQueue.printQueue();
 
+	std::cout << "\nCalling dequeue and removing " << myQueue.dequeue() << '\n';
+
+	myQueue.printQueue();
+
 
 
 	return 0;
