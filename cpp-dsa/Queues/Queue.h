@@ -23,4 +23,6 @@ public:
 	~Queue();
 
 	void printQueue() const;
+
+	void enqueue(int value);
 };
